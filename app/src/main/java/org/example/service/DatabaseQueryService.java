@@ -90,4 +90,13 @@ public class DatabaseQueryService {
             throw new RuntimeException(e);
         }
     }
+
+    public static void main(String[] args) {
+
+        DatabaseQueryService service = new DatabaseQueryService();
+
+        System.out.println(service.findMaxProjectsClient());
+        System.out.println(service.findMaxSalaryWorker());
+        System.out.println(service.findProjectPriceById(1));
+    }
 }

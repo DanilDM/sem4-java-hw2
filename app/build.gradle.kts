@@ -25,6 +25,8 @@ dependencies {
     implementation(libs.guava)
 
     implementation("com.h2database:h2:2.2.224")
+
+    implementation("org.flywaydb:flyway-core:10.15.0")
 }
 
 // Apply a specific Java toolchain to ease working on different environments.
@@ -51,7 +53,7 @@ tasks.register<JavaExec>("populateDb") {
 
 tasks.register<JavaExec>("queryDb") {
     classpath = sourceSets["main"].runtimeClasspath
-    mainClass.set("org.example.Main")
+    mainClass.set("org.example.service.DatabaseQueryService")
 }
 
 tasks.named<Test>("test") {

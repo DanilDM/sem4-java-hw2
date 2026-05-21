@@ -1,7 +1,7 @@
-# Homework 2
+# Homework 2 and 3
 
 ### Опис
-Навчальний Java-проєкт для роботи з базою даних H2 через JDBC.  
+Навчальний Java-проєкт для роботи з базою даних H2 через JDBC. Також з Flyway. 
 Проєкт демонструє створення таблиць, наповнення даними та виконання SQL-запитів.
 
 ---
@@ -11,6 +11,7 @@
 - Gradle
 - H2 Database
 - JDBC
+- Flyway
 
 ---
 
@@ -20,10 +21,19 @@
 - `DatabasePopulateService` - наповнення таблиць даними
 - `DatabaseQueryService` - SQL-запити
 - `sql/` - SQL скрипти
+- `src/main/resources/db/migration` - SQL міграції для Flyway
 
 ---
 
-### Запуск
+### Запуск ДЗ 3
+
+```bash
+./gradlew run
+```
+
+---
+
+### Запуск ДЗ 2
 
 #### 1. Створити таблиці
 ```bash
